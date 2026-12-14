@@ -1,0 +1,11 @@
+{
+    "display_name": "Wardrobe",
+    "loading_order": 71,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "local",
+    "version": "1.0.0",
+    "homePage": ""
+}
